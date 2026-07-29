@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Linking css -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Container.css">
+</head>
+
+<body>
+    <div id="main_container" class="main_container">
+        <div id="container" class="container">
+
+            <div class="navbar_bar">
+                <nav class="nav">
+                    <div class="nav_division_left">
+                        <div class="nld_hamburger">
+                            <img src="assests/hamburger_icons.svg" alt=" ">
+                        </div>
+                        <div class="nld_yt_icon">
+                            <a id="site_logo_link" href="http://www.youtube.com">
+                                <img src="assests/Youtube_logo.svg" alt=" ">
+                                <span id="country_code">IN</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="nav_division_center">
+                        <div class="ncd_search">
+                            <form action="/">
+                                <input type="text" placeholder="Search" name="search">
+                                <button type="submit"><img src="assests/search.svg" alt=""></button>
+                            </form>
+                        </div>
+                        <div class="ncd_search_mic">
+                            <button id="micIconshowTooltip" type="button">
+                                <img src="assests/mic_icon_serach_nearby.svg" alt=" ">
+                            </button>
+                            <div id="micTooltip" class="hide tooltip_for_mic">
+                                <div class="tooltip_content">
+                                    <p>Search with your voice</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="nav_division_right">
+                        <div class="nrd_dot_item">
+                            <img id="itemIconshowTooltip" src="assests/item_icons.svg" alt=" ">
+                            <div id="itemTooltip" class="hide tooltip_for_mic tooltip_for_setings">
+                                <div class="tooltip_content">
+                                    <p>Settings</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nrd_sign_btn">
+                            <img src="assests/profile-circle-svgrepo-com.svg" alt=" ">
+                            <p>Sign in</p>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="nav_essential">
+                <div class="popupbox hide" id="popup_box_window">
+                    <div id="popup_box_window" class="pop_pop_box">
+
+                        <div id="pop_box" class="pop_box">
+                            <div class="top_portion_of_pop_pop">
+                                <div class="close_pop_pop_box_btn">
+                                    <button id="close_mic_pop_pop" type="button">
+                                        <img src="assests/close_icon_btn_.svg" alt="">
+                                    </button>
+                                </div>
+                                <div class="data_of_pop_box">
+                                    <h1 id="data_of_pop_box_content_h1">Search with your voice </h1>
+                                    <p id="data_of_pop_box_content_p">To search by voice, go to your browser settings
+                                        and allow access to microphone</p>
+                                </div>
+                            </div>
+                            <div class="microphone_icon_in_pop_pop_box">
+                                <button id="micBtn" class=" micBtnDisable" type="button">
+                                    <img id="micBtnimg" class=" micBtnDisable_img"
+                                        src="assests/mic_icon_serach_nearby.svg" alt="" srcset="">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item_essential">
+                <div id="dot_item_main_primary" class="dot_item_main_primary hide">
+                    <div class="dot_item_main_menu ">
+                        <div class="dot_item_main">
+                            <!-- Theme -->
+                            <div id="custom_html_for_tootltip" class="hide">
+                                <div class='items_for_appearnes_theme'>
+                                    <div id="items_for_appearnes_theme1"
+                                        class='items_for_appearnes_theme1 item_for_check dot_item_wave_ou2'>
+                                        <img id="gobacktomainmenu_bytheme" src='assests/arrow.svg'>
+                                        <h3>Appearance</h3>
+                                    </div>
+                                    <div id="items_for_appearnes_theme2"
+                                        class='items_for_appearnes_theme2 item_for_check dot_item_wave_ou2'>
+                                        <h4>Setting applies to this browser only</h4>
+                                    </div>
+                                    <div id="items_for_appearnes_theme3"
+                                        class='items_for_appearnes_theme3 item_for_check dot_item_wave_ou2'>
+                                        <img src='assests/cusrrent_selected.svg'>
+                                        <h3>Use device theme</h3>
+                                    </div>
+                                    <div id="items_for_appearnes_theme4"
+                                        class='items_for_appearnes_theme4 item_for_check dot_item_wave_ou2'>
+                                        <img src='' alt='' srcset=''>
+                                        <h3>Dark Mode</h3>
+                                    </div>
+                                    <div id="items_for_appearnes_theme5"
+                                        class='items_for_appearnes_theme5 item_for_check dot_item_wave_ou2'>
+                                        <img src='' alt='' srcset=''>
+                                        <h3>Light Mode</h3>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="dot_item_1" class="dot_item_1 dot_item_child">
+                                <img src="assests/Your_data_on_yt.svg" alt="" srcset="">
+                                <h3>Your data in YouTube</h3>
+                            </div>
+                            <div id="dot_item_2" class="dot_item_2 dot_item_child">
+                                <div class="dot_item_2_flex">
+                                    <img src="assests/theme_on_yt_page_icon.svg" alt="" srcset="">
+                                    <h3>Appearance: Light</h3>
+                                </div>
+                                <div class="dot_item_2_flex_img_arrow">
+                                    <img src="assests/down_arrow.svg" alt="" srcset="">
+
+                                </div>
+                            </div>
+                            <div id="dot_item_3" class="dot_item_3 dot_item_child">
+                                <div class="dot_item_3_flex">
+                                    <img src="assests/Display_lanuagae_by_defauly_icon.svg" alt="" srcset="">
+                                    <h3>Display language: English</h3>
+                                </div>
+
+                                <div class="dot_item_3_flex_img_arrow">
+                                    <img src="assests/down_arrow.svg" alt="" srcset="">
+                                </div>
+                            </div>
+                            <div id="dot_item_4" class="dot_item_4 dot_item_child">
+                                <div class="dot_item_4_flex">
+                                    <img src="assests/restricted_mode_icon.svg" alt="" srcset="">
+                                    <h3>Restricted Mode: Off</h3>
+                                </div>
+
+                                <div class="dot_item_4_flex_img_arrow">
+                                    <img src="assests/down_arrow.svg" alt="" srcset="">
+                                </div>
+                            </div>
+                            <div id="dot_item_5" class="dot_item_5 dot_item_child">
+                                <div class="dot_item_5_flex">
+                                    <img src="assests/location_in_item_icon.svg" alt="" srcset="">
+                                    <h3>Location: India</h3>
+                                </div>
+
+                                <div class="dot_item_5_flex_img_arrow">
+                                    <img src="assests/down_arrow.svg" alt="" srcset="">
+
+                                </div>
+                            </div>
+                            <div id="dot_item_6" class="dot_item_6 dot_item_child">
+                                <img src="assests/keyborad_shortcut.svg" alt="" srcset="">
+                                <h3>Keyboard shortcuts</h3>
+                            </div>
+                            <div id="dot_item_7" class="dot_item_7 dot_item_child">
+                                <img src="assests/setting_icon_item.svg" alt="" srcset="">
+                                <h3>Settings</h3>
+
+                            </div>
+                            <div id="dot_item_8" class="dot_item_8 dot_item_child">
+                                <img src="assests/help_icon_item.svg" alt="" srcset="">
+                                <h3>Help</h3>
+
+                            </div>
+                            <div id="dot_item_9" class="dot_item_9 dot_item_child">
+                                <img src="assests/send_feedback_icon.svg" alt="" srcset="">
+                                <h3>Send feedback</h3>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <section class="heroSection">
+                <div class="heroSectionMain">
+                    <div class="hearSectionMainArea">
+                        <div class="hero_sec_img_area">
+                            <img src="assests/yt_premium_logo_for_head_banner.png" alt="">
+                            <img src="" alt="">
+                            <span>All YouTube. No interruptions.</span>
+                        </div>
+                        <div class="para_area_hero_section">
+                            <p>YouTube and YouTube Music ad-free, offline, and in the background <br>
+                                Prepaid and monthly plans available. <span>Starts at ₹89.00​/month.</span> Free trials
+                                with monthly plans. Benefits vary by plan </p>
+                        </div>
+                        <div class="hero_sec_btn_and_link_area">
+                            <div class="btn">
+                                <button type="button">
+                                    Get YouTube Premium
+                                </button>
+                            </div>
+
+                            <p>Or save money with a <a href=""> shared or student plan </a></p>
+                            <span>Free trial for eligible new members only. </span>
+                            <a class="rs_link" href="">Restrictions apply.</a>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="new_tag_yt">
+                <div class="sub_cont_of_new_tag">
+                    <div class="overlays_for_track">
+
+                    </div>
+                    <div class="box_of_new_tag">
+                        <div class="box_2_of_new_tag">
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag"><img
+                                        src="assests/premium_lp2_small_feature_Ad-free_light_phone_200x148.webp" alt="">
+                                </div>
+                                <div class="bottomn_of_new_tag">
+                                    <span>Ad-free so you can immerse in your favorite videos without interruption</span>
+                                </div>
+                            </div>
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_small_feature_DownloadMultiple_light_phone_200x169.webp"
+                                        alt="">
+                                </div>
+                                <div class="bottomn_of_new_tag">
+                                    <span>Download videos to watch later when you’re offline or on the go</span>
+                                </div>
+                            </div>
+
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_onboarding_bg_play_light_200x200.webp" alt="">
+                                </div>
+
+                                <div class="bottomn_of_new_tag">
+                                    <span>Background play so you can keep listening with your screen locked</span>
+                                </div>
+                            </div>
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_small_feature_UnlimitedMusic_light_phone_200x168.webp"
+                                        alt="">
+                                </div>
+
+                                <div class="bottomn_of_new_tag">
+                                    <span>Stream all the music you want to hear, ad-free on the YouTube Music app</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box_2_of_new_tag">
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag"><img
+                                        src="assests/premium_lp2_small_feature_Ad-free_light_phone_200x148.webp" alt="">
+                                </div>
+                                <div class="bottomn_of_new_tag">
+                                    <span>Ad-free so you can immerse in your favorite videos without interruption</span>
+                                </div>
+                            </div>
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_small_feature_DownloadMultiple_light_phone_200x169.webp"
+                                        alt="">
+                                </div>
+                                <div class="bottomn_of_new_tag">
+                                    <span>Download videos to watch later when you’re offline or on the go</span>
+                                </div>
+                            </div>
+
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_onboarding_bg_play_light_200x200.webp" alt="">
+                                </div>
+
+                                <div class="bottomn_of_new_tag">
+                                    <span>Background play so you can keep listening with your screen locked</span>
+                                </div>
+                            </div>
+                            <div class="item1_of_new_tag item_of_new_tag">
+                                <div class="top_of_new_tag">
+                                    <img src="assests/premium_lp2_small_feature_UnlimitedMusic_light_phone_200x168.webp"
+                                        alt="">
+                                </div>
+
+                                <div class="bottomn_of_new_tag">
+                                    <span>Stream all the music you want to hear, ad-free on the YouTube Music app</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="price_and_plans">
+                <div class="p_and_p_container">
+                    <div class="front_text_area_of_plan">
+                        <h1>Join over <spa class="user_count_in_pice_section"> 125 </span> million Premium⁠ ⁠members
+                        </h1>
+                    </div>
+                    <div class="card_price_and_plan">
+                        <div class="price_section_1">
+                            <div class="box_1_of_price_section_1 price_box">
+                                <div class="box1_top">
+                                    <img class="box_top_img_icon" src="assests/indivisual_memeber_section_icon.svg"
+                                        alt="">
+                                    <span class="box_top_txt">Individual</span>
+                                </div>
+                                <div class="box1_middle">
+                                    <span class="box_middle_txt">Prepaid or monthly</span>
+                                    <p class="box_middle_price">Starts at ₹149.00​/month</p>
+                                    <span class="feature_acc_to_price_middle_of_box">Free trials with monthly
+                                        plans</span>
+                                </div>
+                                <div class="box1_end">
+                                    <div class="btn box_btn">
+                                        <button type="button">
+                                            Get YouTube Premium
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                            <div class="box_2_of_price_section_1 price_box">
+                                <div class="box1_top">
+                                    <img class="box_top_img_icon" src="assests/family_memeber_section_icon.svg" alt="">
+                                    <span class="box_top_txt">Family</span>
+                                </div>
+                                <div class="box1_middle">
+                                    <span class="box_middle_txt">Monthly</span>
+                                    <p class="box_middle_price">₹299.00​/month</p>
+                                    <span class="feature_acc_to_price_middle_of_box">1-month trial for ₹0 </span> <br>
+                                    <span class="detail_of_what_we_offer">Add up to 5 family members (ages 13+) in your
+                                        household. Free trial for eligible new members only.
+                                        <a href="" class="rs_link">Restrictions apply.</a> </span>
+                                </div>
+                                <div class="box1_end">
+                                    <div class="btn box_btn box_btn_v2">
+                                        <button type="button">
+                                            Try 1 month for ₹0
+
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="box_3_of_price_section_1 price_box">
+                                <div class="box1_top">
+                                    <img class="box_top_img_icon" src="assests/two_member_memeber_section_icon.svg"
+                                        alt="">
+                                    <span class="box_top_txt">Two-person</span>
+                                </div>
+                                <div class="box1_middle">
+                                    <span class="box_middle_txt">Monthly</span>
+                                    <p class="box_middle_price">₹219.00​/month</p>
+                                    <span class="feature_acc_to_price_middle_of_box">1-month trial for ₹0 </span> <br>
+                                    <span class="detail_of_what_we_offer">Add 1 other member (ages 13+) from your
+                                        household. Free trial for eligible new members only.
+                                        <a href="" class="rs_link">Restrictions apply.</a> </span>
+                                </div>
+                                <div class="box1_end">
+                                    <div class="btn box_btn box_btn_v2">
+                                        <button type="button">
+                                            Try 1 month for ₹0
+
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="box_4_of_price_section_1 price_box">
+                                <div class="box1_top">
+                                    <img class="box_top_img_icon" src="assests/student_member_memeber_section_icon.svg"
+                                        alt="">
+                                    <span class="box_top_txt">Student</span>
+                                </div>
+                                <div class="box1_middle">
+                                    <span class="box_middle_txt">Monthly</span>
+                                    <p class="box_middle_price">₹89.00​/month</p>
+                                    <span class="feature_acc_to_price_middle_of_box">1-month trial for ₹0 </span> <br>
+                                    <span class="detail_of_what_we_offer">Eligible students only. Annual verification
+                                        required. Free trial for eligible new members only.
+                                        <a href="" class="rs_link">Restrictions apply.</a> </span>
+                                </div>
+                                <div class="box1_end">
+                                    <div class="btn box_btn box_btn_v2 arrow_btn">
+                                        <button type="button">
+                                            <img src="assests/flight_dj.svg" alt="">
+                                            Try 1 month for ₹0
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section class="price_and_plan_new">
+                <div class="front_text_area_of_plan">
+                    <h1>Save <spa class="user_count_in_pice_section">40%</span> with Premium Lite*
+                    </h1>
+                </div>
+                <div class="price_and_plan_new_container">
+                    <div class="price_and_plan_new_box price_box price_box_new">
+                        <div class="box1_top box1_top_new">
+                            <div class="box1_top_left">
+                                <img class="box_top_img_icon" src="assests/indivisual_memeber_section_icon.svg" alt="">
+                                <span class="box_top_txt">Premium Lite</span>
+                            </div>
+                            <div class="box1_top_right">
+                                <span>New</span>
+                            </div>
+                        </div>
+                        <div class="box1_middle">
+                            <span class="box_middle_txt">Monthly</span>
+                            <p class="box_middle_price">₹89.00​/month</p>
+                            <span class="feature_acc_to_price_middle_of_box feature_in_box">1-month trial for ₹0 </span>
+                            <div class="new_price_what_offer_list">
+                                <div class="feature">
+                                    <img src="assests/right_arrow_.svg" alt=""><span>
+                                        Most videos ad-free </span>
+                                </div>
+                                <div class="feature"><img src="assests/right_arrow_.svg" alt=""><span>Background play
+                                        most videos</span></div>
+                                <div class="feature"><img src="assests/right_arrow_.svg" alt=""><span>Download most
+                                        videos</span></div>
+                                <div class="feature"><img src="assests/cross_sing_icon.svg" alt=""><span>Ad-free YouTube
+                                        Music</span></div>
+                            </div>
+                            <br>
+                            <span class="detail_of_what_we_offer d_w_w_off">Premium Lite benefits available on most
+                                non-music content, excluding Shorts. Ads may appear when you search or browse.
+                                <a href="" class="rs_link rs_link_2">Learn more. Restrictions apply. </a> </span>
+                        </div>
+                        <div class="box1_end">
+                            <div class="btn box_btn">
+                                <button type="button">
+                                    Try 1 mounth for ₹0
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_of_price_and_plan_two">
+                    <p>*40% cheaper than the Premium Monthly Individual plan</p>
+                </div>
+            </section>
+
+            <section class="exculsive_feature">
+                <div class="front_text_area_of_plan front_text_area_of_plan_e_F">
+                    <h1>Exclusive features — only on Premium
+                    </h1>
+                </div>
+                <div class="container_of_sec3_ee"></div>
+                <div class="container_of_section3_ef">
+                    <div class="sub_containet_of_section3">
+                        <div class="box_of_container_section3_left">
+                            <img src="assests/premium_lp2_large_feature_AdFree_light_phone_632x455.webp" alt="">
+                        </div>
+                        <div class="box_of_container_section3_right">
+                            <h1>Stream videos without interruptions.</h1>
+                            <span>Immerse yourself in more of your favorite content, ad-free.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="preview_window">
+                <div class="preview_window_container">
+                    <div class="container_pw">
+                        <div class="pw_left_item_in_container">
+                            <div class="pw_left_container_content">
+                                <img src="assests/hpp_ytm_logo_dark_330x48.png" alt="">
+                                <h1>Plus, stream music ad-free on the YouTube Music app</h1>
+                                <span>Get 100+ million official songs and podcasts, plus hard-to-find live tracks,
+                                    remixes, DJ sets, and covers.</span>
+                            </div>
+                        </div>
+                        <div class="pw_right_item_in_container">
+                            <img src="assests/premium_lp2_large_feature_MusicModuleSquare_phone_640x550.webp" alt=""
+                                srcset="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="exculsive_feature">
+
+                <div class="container_of_sec3_ee"></div>
+                <div class="container_of_section3_ef sec3_rep">
+                    <div class="sub_containet_of_section3 sec_3_rep_cont">
+                        <div class="box_of_container_section3_left">
+                            <img src="assests/premium_lp2_large_feature_UnlimitedDownloads_light_phone_632x615.webp"
+                                alt="">
+                        </div>
+                        <div class="box_of_container_section3_right sec3_rep_text">
+                            <h1>Watch videos offline</h1>
+                            <span>Download your favorite videos to enjoy them anytime, anywhere, with or without
+                                internet.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="exculsive_feature">
+
+                <div class="container_of_sec3_ee"></div>
+                <div class="container_of_section3_ef sec3_rep">
+                    <div class="sub_containet_of_section3 sec_4_rep_cont">
+                        <div class="box_of_container_section3_left">
+                            <img src="assests/premium_lp2_onboarding_bg_play_light_400x400.webp" alt="">
+                        </div>
+                        <div class="box_of_container_section3_right sec3_rep_text">
+                            <h1>Play YouTube in the background</h1>
+                            <span>Continue listening to videos with your screen off</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="compare_member_ship">
+                <div class="top_text_of_member_ship">
+                    <div class="front_text_area_of_plan">
+                        <h1>Compare memberships
+                        </h1>
+                    </div>
+                </div>
+                <div class="compare_mp_containerhead">
+                    <div class="membership_container">
+                        <div class="membership_box">
+                            <div class="banner_mb_1 top_of_mb_box">
+                                <div class="banner_mb_1_child banner_mb_1_child_1 ">
+
+                                </div>
+                                <div class="banner_mb_1_child banner_mb_1_child_2">
+                                    <div class="space_div_for_mb">
+
+                                    </div>
+                                    <span class="banner_mb_1_child_2_span">YouTube</span>
+                                </div>
+                                <div class="banner_mb_1_child banner_mb_1_child_3">
+                                    <div class="box1_top_right box_1_1">
+                                        <span>New</span>
+                                    </div>
+                                    <span class="banner_mb_1_child_3_span">Premium Lite</span>
+                                    <p>₹89.00​/mo</p>
+                                    <span class="banner_mb_cencel_item_span">Cancel anytime</span>
+                                    <div class="btn box_btn mb_btn">
+                                        <button type="button">
+                                            1 mounth for ₹0
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="banner_mb_1_child banner_mb_1_child_4">
+                                    <div class="space_div_for_mb">
+
+                                    </div>
+                                    <span class="banner_mb_1_child_4_span">Premium</span>
+                                    <p>₹149.00​/mo</p>
+                                    <span class="banner_mb_cencel_item_span">Cancel anytime</span>
+                                    <div class="btn box_btn mb_btn">
+                                        <button type="button">
+                                            1 mounth for ₹0
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content_mb_2 middle_of_mb_box">
+                                <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                        Millions of videos across devices
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item">
+                                </div>
+                                <div class="content_all_child_of_2item">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+
+                                </div>
+                                <div class="content_all_child_of_2item">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                </div>
+                            </div>
+                            <div class="content_mb_3 middle_of_mb_box">
+                                <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                        Ad-free YouTube videos
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                    <span> &ZeroWidthSpace;</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>Most videos*</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>All videos</span>
+                                </div>
+                            </div>
+                            <div class="content_mb_4 middle_of_mb_box">
+                                 <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                        Ad-free YouTube Kids
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                    <span> &ZeroWidthSpace;</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>Most videos*</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>All videos</span>
+                                </div>
+                            </div>
+                            <div class="content_mb_5 middle_of_mb_box">
+                                 <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                       Background play
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                    <span> &ZeroWidthSpace;</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>Most videos*</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>All videos</span>
+                                </div>
+                            </div>
+                            <div class="content_mb_6 middle_of_mb_box">
+                                <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                       Download and play offline
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                    <span> &ZeroWidthSpace;</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>Most videos*</span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                    <span>All videos</span>
+                                </div>
+                            </div>
+                            <div class="content_mb_7 middle_of_mb_box">
+                                <div class="content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                      Ad-free YouTube Music app
+                                    </span>
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                </div>
+                                <div class="content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                </div>
+                            </div>
+                            <div class="content_mb_8 bottom_of_mb_box">
+                                <div class=" content_all_child_of_2item content_all_child_of_2item_1">
+                                    <span>
+                                      Continue watching, queuing, Jump ahead, high quality audio & video, and more
+                                    </span>
+                                </div>
+                                <div class=" bottom_of_mb_box_item content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                    <span> &ZeroWidthSpace;</span>
+                                </div>
+                                <div class="bottom_of_mb_box_item content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/miuns_arro.svg" alt="">
+                                   
+                                </div>
+                                <div class="bottom_of_mb_box_item content_all_child_of_2item content_all_child_of_2item_extra">
+                                    <img src="assests/write_tick_in_circle.svg" alt="" srcset="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+ <div class="banner_of_tandc_cm">
+                <span class="feature_acc_to_price_middle_of_box">*About features on Premium Lite
+</span>
+<p class="detail_of_what_we_offer" >Premium Lite benefits available on most non-music content, excluding Shorts. Ads may appear when you search or browse. <a class="rs_link" href=""> Learn more.</a> </p>
+            </div>
+                </div>
+
+            </section>
+
+            <section class="exculsive_feature">
+
+                <div class="container_of_sec3_ee container_of_sec3_ee_v2"></div>
+                <div class="container_of_section3_ef sec3_rep">
+                    <div class="sub_containet_of_section3 sec_3_rep_cont">
+                        <div class="box_of_container_section3_left">
+                            <img src="assests/PremiumLite_Music_632x454.webp" alt="">
+                        </div>
+                        <div class="box_of_container_section3_right sec3_rep_text">
+                            <h1>Choose the Premium that works for you</h1>
+                            <span>Premium is all of YouTube and YouTube Music ad-free, offline, and in the background. Enjoy every Premium feature across all content.Premium Lite is a good fit for you if you mainly watch videos from creators since music videos, concerts, and songs may play with ads and won’t be available offline or in the background.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+           
+
+            <section class="heroSection_V2">
+                <div class="heroSectionMain">
+                    <div class="hearSectionMainArea hearSectionMainArea_v2">
+                        <div class="hero_sec_img_area">
+                            <span>Ready to try Premium?</span>
+                        </div>
+                        <div class="para_area_hero_section para_area_hero_section_v2">
+                            <p>Prepaid and monthly plans available. <span> Starts at ₹89.00​/month. </span> Free trials with monthly plans. Benefits vary by plan</p>
+                        </div>
+                        <div class="hero_sec_btn_and_link_area">
+                            <div class="btn">
+                                <button type="button">
+                                    Get YouTube Premium
+                                </button>
+                            </div>
+
+                            <span>Free trial for eligible new members only. </span>
+                            <a class="rs_link" href="">Restrictions apply.</a>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quich_qanda">
+                <div class="container_of_quick_qanda">
+                         <div class="hero_sec_img_area_v2">
+                            <span>Your questions, answered</span>
+                        </div>
+                        
+                        <div class="qandholder">
+                            <div class="qanditem" id="qanditem1">
+                                <div class="heading_qandt">
+                                <span>What's included with YouTube Premium?</span>
+                                <img  id="qanditem12" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                <div class="content_qand_t hide" id="qanditem11">
+                                    <div class="part_1_of_content_q_and_t">
+                                        <p>YouTube Premium offers an ad-free experience across all of YouTube, YouTube Kids, and YouTube Music. Premium memberships include YouTube Music Premium, a standalone app where you can listen to over 100 million songs ad-free.  <a href="#">Learn more.</a></p>
+                                    </div> 
+                                     <div class="part_2_of_content_q_and_t">
+                                        <p>YouTube Premium also includes access to some other features:</p>    
+                                        <ul>
+                                            <li><span class="bolder"> Picture-in-picture:</span> Watch music content with picture-in-picture when using other apps
+</li>
+                                            <li><span class="bolder">Jump ahead:  </span> <span>Get to the content that you care about faster</span> </li>
+                                            <li><span class="bolder" >Continue watching:</span><span>Resume watching where you left off even when you switch between devices</span></li>
+                                            <li><span class="bolder" >High-quality video: </span> <span>Get enhanced bitrate 1080p for extra crisp and clear videos with lots of detail and motion</span> </li>
+                                            <li><span class="bolder">High-quality audio:</span> <span> Enjoy a richer listening experience at 256kbps when watching eligible music videos
+                                            </span> </li>
+                                            <li> <span class="bolder" > Smart downloads:</span> <span> Get recommended videos automatically added to your downloads for offline viewing</span> </li>
+                                            <li><span class="bolder" > Queuing: </span> <span>Set up videos to watch next without interrupting your current watch session</span> </li>
+                                            
+                                        </ul>
+                                    </div> 
+                                </div>
+                            </div>
+
+                            <div class="qanditem qanditem2" id="qanditem2">
+                                <div class="heading_qandt">
+                                <span>What's included with YouTube Premium Lite?</span>
+                                <img id="qanditem22" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                 <div class="content_qand_t hide" id="qanditem21">
+                                    <div class="part_1_of_content_q_and_t">
+                                        <p>Premium Lite benefits (background play, downloads, ad-free) available on most non-music content, excluding Shorts. Ads may appear when you search or browse.  <a href="#">Learn more.</a></p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            <div class="qanditem qanditem3" id="qanditem3">
+                                <div class="heading_qandt" >
+             
+                                <span>What’s the difference between Premium and Premium Lite?</span>
+                                <img id="qanditem32" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                <div class="content_qand_t hide" id="qanditem31">
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>Premium Lite's features apply to most non-music content on YouTube. This means you'll be able to watch your favorite podcasts and creator videos ad-free, offline, and in the background.</p>
+                                    </div> 
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>Ad-free streaming, background play, and downloads aren't available for music-focused content like official music videos, covers, and dance videos. <a href="#">Learn more.</a></p>
+                                    </div> 
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>Premium unlocks all of YouTube and YouTube Music ad-free, offline, and in the background. Plus, enjoy exclusive Premium features across all content without interruptions.</p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            <div class="qanditem qanditem4" id="qanditem4">
+                                <div class="heading_qandt">
+                                 
+                                <span>How do I download videos and music?</span>
+                                <img id="qanditem42" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                <div class="content_qand_t hide" id="qanditem41">
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>You can download and watch videos and music on your mobile device using the YouTube app, the YouTube Music app, or the YouTube Kids app. You can also download videos and watch on your computer using Chrome, Edge & Opera browsers.</p>
+                                    </div> 
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>You can watch or listen to content offline for up to 30 days without being connected to the internet.</p>
+                                    </div> 
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p><a href="">Learn more about how to watch videos offline</a></p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            <div class="qanditem qanditem5" id="qanditem5">
+                                <div class="heading_qandt">
+                                 
+                                <span>How do I play videos and music in the background?</span>
+                                <img id="qanditem52" src="assests/down_arrow.svg" alt="">
+                                </div>
+
+                                <div class="content_qand_t hide" id="qanditem51">
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p>Background play is on by default for YouTube, YouTube Music, and YouTube Kids. This means if you're watching a video on YouTube and you leave the YouTube app, the video will keep playing in the background until you pause it. You can turn off background play anytime in your settings.
+</p>
+                                    </div> 
+                                   
+                                    <div class="part_2_of_content_q_and_t">
+                                        <p><a href="">Learn more about background play</a></p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            <div class="qanditem qanditem6" id="qanditem6">
+                                <div class="heading_qandt">
+                                
+                                <span>How do I add people to my plan?</span>
+                                <img id="qanditem62" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                <div class="content_qand_t hide" id="qanditem61">
+                                    <div class="part_1_of_content_q_and_t">
+                                        <p>You can add members through the Purchases and Memberships page by clicking on edit next to Family Sharing settings. You can share your YouTube Premium membership with up to one additional household member with a Two-person plan and 5 additional household members with a Family plan. Once you get a plan, you can add members if you’re the family manager of your plan. Family members sharing a plan must live in the same household as the family manager and have a Google account. Each family member gets their own private, personalized account.</p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            <div class="qanditem qanditem7" id="qanditem7">
+                                <div class="heading_qandt">
+                                <span>How can I cancel my membership?</span>
+                                <img id="qanditem72" src="assests/down_arrow.svg" alt="">
+                                </div>
+                                <div class="content_qand_t hide" id="qanditem71">
+                                    <div class="part_1_of_content_q_and_t">
+                                        <p>Cancel your membership by visiting the  <a href="">Purchases and memberships</a> page. You can rejoin Premium or Premium Lite at any time. </p>
+                                    </div> 
+                                 </div>
+                            </div>
+                            
+                             <div class=" qanditem8">
+                                 <span>Have other questions? <br>Visit the <a class="rs_link rs_link_V2" href="">YouTube Help Center</a>  </span>
+                            </div>
+                        </div>
+                </div>
+            </section>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Linking javascript files -->
+    <script src="script.js"></script>
+    <script src="mic_permission.js"></script>
+    <script src="item_toggle.js"></script>
+</body>
+
+</html>

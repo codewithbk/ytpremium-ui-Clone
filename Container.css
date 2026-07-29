@@ -1,0 +1,1172 @@
+@font-face {
+    font-family: Youtube;
+    /* set name */
+    src: url(assests/YouTubeSansDarkExtrabold.otf);
+    /* url of the font */
+}
+@font-face {
+    font-family: Youtube Light;
+    src: url(assests/YouTubeSansBold.otf);
+}
+
+:root {
+    --yt-hero-main-font: #0f0f0f;
+    --ytt-hero-btn-bg: #065fd4;
+    --ytt-hero-btn-bg-hover: #044dac;
+    --yt-link-heo-color: #065FD4;
+    --yt-hero-tandc-color: #060606;
+    --yt-text-fade-color: #606060;
+    --white: #ffffff;
+    --black: #000000;
+    --border-of-mb-item: rgba(0, 0, 0, 0.2);
+    --tandm-bg: rgba(0, 0, 0, 0.05);
+}
+
+.heroSection {
+    width: 100%;
+    height: 100%;
+    background-image: url("assests/white_gradient_at_light_mode.jpg");
+    background-size: 105% 105%;
+    background-repeat: no-repeat;
+
+}
+
+.heroSectionMain {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.hearSectionMainArea {
+    height: 100%;
+    margin-bottom: 60px;
+}
+
+.hero_sec_img_area {
+    margin-top: 104px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: Youtube;
+    font-size: 4.8rem;
+    line-height: 6.1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.hero_sec_img_area img {
+    max-height: 40px;
+    height: 40px;
+    max-width: 250px;
+}
+
+.hero_sec_img_area span {
+    font-size: 0.8em;
+    color: var(--yt-hero-main-font);
+}
+
+.para_area_hero_section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    text-align: center;
+    color: var(--premium-yt-spec-text-primary);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.2rem;
+    line-height: 2.6rem;
+    font-weight: 400;
+    color: var(--yt-hero-main-font);
+}
+
+.para_area_hero_section p {
+    width: 90%;
+}
+
+.para_area_hero_section span {
+
+    font-weight: 700;
+
+}
+
+.hero_sec_btn_and_link_area {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero_sec_btn_and_link_area .btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 40px;
+    outline: none;
+}
+
+.btn button {
+    color: var(--white);
+    padding: 15px 25px;
+    border-radius: 999px;
+    outline: none;
+    border: 1px solid var(--white);
+    font-weight: 600;
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1rem;
+    background-color: var(--ytt-hero-btn-bg);
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background-color: var(--ytt-hero-btn-bg-hover);
+
+}
+
+.hero_sec_btn_and_link_area p {
+    text-align: center;
+    margin-top: 40px;
+    color: var(--premium-yt-spec-text-primary);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1rem;
+    font-weight: 400;
+}
+
+.hero_sec_btn_and_link_area p a,
+.rs_link {
+    text-decoration: none;
+    color: var(--yt-link-heo-color);
+    font-family: Roboto, "Arial", sans-serif;
+}
+
+.hero_sec_btn_and_link_area span {
+    text-align: center;
+    margin-top: 40px;
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 0.78rem;
+    line-height: 1.2rem;
+    font-weight: 400;
+    color: var(--yt-hero-tandc-color);
+    opacity: 0.8;
+}
+
+.rs_link {
+    font-size: 0.78rem;
+}
+
+.price_and_plans,
+.price_and_plan_new {
+    padding: 32px 64px;
+    
+
+}
+
+.exculsive_feature {
+    width: 100%;
+}
+
+.front_text_area_of_plan_e_F {
+    width: 80%;
+}
+
+.front_text_area_of_plan {
+    font-family: Youtube, Roboto, sans-serif;
+    font-size: 2rem;
+    line-height: 5.5rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--yt-hero-main-font);
+    /* change media */
+}
+
+.user_count_in_pice_section {
+    font-weight: 1000;
+}
+
+.card_price_and_plan {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.price_section_1 {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.box_1_of_price_section_1 {
+    min-width: 290px;
+    width: 100%;
+}
+
+.price_box {
+    margin: 16px;
+    max-width: 290px;
+    height: fit-content;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, .08);
+    border-radius: 24px;
+    background-color: var(--white);
+    font-family: Roboto, "Arial", sans-serif;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.box1_top {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.8em;
+    padding-bottom: 16px;
+}
+
+.box_top_txt {
+    color: var(--yt-hero-main-font);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.7rem;
+    line-height: 3.2rem;
+    font-weight: 700;
+}
+
+.box1_middle {
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 16px 0px;
+}
+
+.box_middle_txt {
+    color: var(--yt-text-fade-color);
+    font-size: 0.8rem;
+    line-height: 1.8rem;
+    font-weight: 500;
+    line-height: 16px;
+}
+
+.box_middle_price {
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.4rem;
+    line-height: 2.2rem;
+    font-weight: 700;
+    font-weight: 400;
+    color: var(--yt-hero-main-font);
+}
+
+.box_btn button {
+    width: 100%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    padding: 16px auto;
+    font-size: 1rem;
+    margin-top: 25px;
+}
+
+.feature_acc_to_price_middle_of_box {
+    color: var(--yt-hero-main-font);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1rem;
+    line-height: 2rem;
+    font-weight: 500;
+    line-height: 18px;
+}
+
+
+.detail_of_what_we_offer {
+    color: var(--yt-text-fade-color);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 0.8rem;
+    line-height: 1.8rem;
+    font-weight: 400;
+    line-height: 16px;
+
+}
+
+.box_btn_v2 button {
+    background-color: #DEF1FF;
+    color: #2225f1a4;
+}
+
+.box_btn_v2 button:hover {
+    background-color: #DADFE6;
+}
+
+.arrow_btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.arrow_btn img {
+    left: 30px;
+    position: absolute;
+}
+
+.price_and_plan_new_container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: clamp(2rem, 6rem, 8rem);
+}
+
+.feature_in_box {
+    font-size: 0.9rem;
+}
+
+.price_box_new {
+    max-width: 500px;
+    min-width: 290px;
+    margin: 16px;
+}
+
+
+.box1_top_new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box1_top_left {
+    gap: 1em;
+    display: flex;
+}
+
+.box1_top_right {
+    margin-right: 10px;
+}
+
+
+.box1_top_right span {
+    padding: 5px;
+    font-size: 0.7em;
+    font-weight: 600;
+    color: var(--yt-link-heo-color);
+    position: relative;
+    border: 1px solid var(--yt-link-heo-color);
+    border-radius: 5px;
+}
+
+.box1_top_right span::before {
+    content: "";
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    bottom: 0%;
+    position: absolute;
+    width: 21px;
+    height: 12px;
+    border: 1px solid var(--yt-link-heo-color);
+    padding: 5px;
+    border-radius: 5px;
+    animation: pulse 2s linear infinite;
+}
+
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+        filter: blur(0.1px);
+    }
+
+    30% {
+        transform: scale(1.2);
+        opacity: 0.6;
+        filter: blur(0.3px);
+
+    }
+
+    50% {
+        transform: scale(1.4);
+        opacity: 0.3;
+        filter: blur(0.6px);
+    }
+
+    80% {
+        transform: scale(1.6);
+        opacity: 0;
+        filter: blur(1px);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+.new_price_what_offer_list {
+    padding: 10px 0px;
+    padding-bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.feature {
+    display: flex;
+    gap: 0.5em;
+    padding: 5px;
+}
+
+.feature img {
+    opacity: 0.7;
+    width: 16px;
+    height: 16px;
+}
+
+.feature span {
+    color: var(--yt-hero-main-font);
+    font-size: 0.75em;
+    font-weight: 400;
+}
+
+.rs_link_2,
+.d_w_w_off {
+    font-size: 0.7rem;
+}
+
+.footer_of_price_and_plan_two {
+    text-align: center;
+    color: var(--yt-text-fade-color);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1rem;
+    line-height: 1.8rem;
+    font-weight: 400;
+    line-height: 16px;
+    margin-top: 48px;
+}
+
+.front_text_area_of_plan_e_F {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.front_text_area_of_plan_e_F h1 {
+    width: 90%;
+    font-size: clamp(3rem, 4.5rem, 6rem);
+}
+
+
+.new_tag_yt{
+    margin: auto;
+    max-width: 1300px;
+}
+
+.sub_cont_of_new_tag{
+    overflow: hidden;
+    position: relative;
+}
+.overlays_for_track{
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to right,
+            white 0%,
+            rgba(255,255,255,.9) 4%,
+            rgba(255,255,255,0) 10%,
+            rgba(255,255,255,0) 90%,
+            rgba(255,255,255,.9) 96%,
+            white 100%
+        );
+}
+.box_of_new_tag {
+    
+    padding: 32px 64px;
+    display: flex;
+}
+.box_2_of_new_tag{
+     position: relative;
+    z-index: 1;
+display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: marequee 20s infinite linear;    
+}
+
+.box_of_new_tag:hover .box_2_of_new_tag{
+    animation-play-state: paused;
+}
+
+@keyframes marequee {
+    0%{
+        transform: translateX(0);
+    } 50%{
+        transform: translateX(-50%);
+    } 100%{
+        transform: translateX(-100%);
+    }
+    
+}
+
+.item_of_new_tag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 16px;
+    width: 260px;
+    min-width: 260px;
+    height: 250px;
+    gap: 1rem;
+
+}
+
+.top_of_new_tag{
+    flex: 1;
+    padding: 20px;
+}
+.top_of_new_tag img{
+    width: 100px;
+    max-height: 90px;
+}
+
+.bottomn_of_new_tag{
+    flex: 1;
+    text-align: center;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.bottomn_of_new_tag span{
+       font-family: Roboto, "Arial", sans-serif;
+    font-size: 0.9rem;
+    line-height: 2rem;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+
+
+.price_and_plan_new_box{
+    overflow: hidden ;
+    position: relative;
+    transition: all 1s ease-in-out;
+}
+
+
+.price_and_plan_new_box:hover{
+    transform: scale(1.02);
+        box-shadow: rgba(18, 1, 255, 0.4) 0px 2px 16px;
+background: linear-gradient(180deg,rgba(255, 255, 255, 1) 65%, rgba(1, 98, 255, 0.12) 100%, rgba(34, 0, 255, 0.076) 100%);
+}
+
+.price_and_plan_new_box::after{
+content: "";
+    position: absolute;
+    top: 0%;
+    left: -150%;
+    height: 200%;
+    width: 100%;
+     background: linear-gradient(
+        115deg,
+        transparent 0%,
+        rgba(255,255,255,0) 35%,
+        rgba(255,255,255,.95) 50%,
+        rgba(255,255,255,0) 65%,
+        transparent 100%
+    );
+    transform: skewX(-25deg);
+    transition: all 1s linear
+
+}
+.price_and_plan_new_box:hover::after{
+filter: blur(8px);
+    
+   left: 180%;
+}
+
+.container_of_sec3_ee {
+    padding: 60px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.container_of_section3_ef {
+    margin: 60px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub_containet_of_section3 {
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.box_of_container_section3_left {
+    flex: 1;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    background-size: cover;
+}
+
+.box_of_container_section3_left img {
+    width: 100%;
+}
+
+.box_of_container_section3_right {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    flex: 1;
+    background-size: cover;
+    margin: 0 48px;
+}
+
+.box_of_container_section3_right h1 {
+    font-family: Youtube, Roboto, sans-serif;
+    font-size: clamp(2.2rem, 2.5rem, 3rem);
+    line-height: 3.6rem;
+    font-weight: 700;
+}
+
+.box_of_container_section3_right span {
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.1rem;
+    line-height: 2.8rem;
+    margin-top: 20px;
+    font-weight: 400;
+    color: var(--yt-text-fade-color);
+}
+
+.preview_window {
+    display: flex;
+    justify-content: center;
+}
+
+.preview_window_container {
+    margin: 60px 80px;
+    max-width: 1440px;
+}
+
+.container_pw {
+    display: flex;
+}
+
+.pw_left_item_in_container {
+    flex: 1;
+    background-image: url('assests/premium_lp2_large_feature_MusicModuleSquare_text_background_tablet.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top-left-radius: 38.5px;
+    border-bottom-left-radius: 38.5px;
+    display: flex;
+    align-items: center;
+}
+
+.pw_left_item_in_container h1 {
+    color: var(--white);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 2.6rem;
+    line-height: 3rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.pw_left_container_content {
+    margin: 48px;
+    gap: 1em;
+
+}
+
+.pw_left_container_content img {
+    width: 138px;
+    height: 20px;
+}
+
+.pw_left_container_content span {
+    color: var(--white);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.2rem;
+    line-height: 2.2rem;
+    font-weight: 400;
+}
+
+.pw_right_item_in_container {
+    flex: 1;
+    display: flex;
+}
+
+
+.pw_right_item_in_container img {
+    border-top-right-radius: 38.5px;
+    border-bottom-right-radius: 38.5px;
+    width: 100%;
+
+}
+
+
+.sec3_rep{
+    margin: 0px 80px;
+}
+
+
+
+
+.sec3_rep_text span{
+    line-height: 1.7rem;
+    padding-right: 0px;
+}
+
+
+.sec_3_rep_cont{
+    flex-direction: row-reverse;
+    max-width: 1200px;
+}
+.sec_4_rep_cont{
+    flex-direction: row;
+    max-width: 1200px;
+}
+
+.top_text_of_member_ship{
+    margin: 60px 80px;
+}
+
+
+.compare_mp_containerhead{
+    max-width: 1050px;
+    margin: auto;
+    padding: 30px 50px;
+}
+
+
+
+.membership_container{
+    margin: 32px auto 24px;
+    
+}
+
+.membership_box{
+    display: flex;
+    flex-direction: column;
+    gap: 0em;
+}
+
+.top_of_mb_box,
+.middle_of_mb_box,
+.bottom_of_mb_box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    column-gap: 1.5rem;
+    place-items: center;
+}
+
+
+.banner_mb_1_child{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px 0px;
+    font-family: Roboto,"Arial",sans-serif;
+    gap: 0.4em;
+}
+
+.space_div_for_mb{
+    height: 20px;
+    width: 100%;
+}
+.mb_btn button{
+    margin: 0px;
+        padding: 10px 20px;
+    font-weight: 600;
+    font-size: 0.75em;
+    font-family: Roboto, "Arial", sans-serif;
+}
+.banner_mb_1_child_2,.banner_mb_1_child_3,.banner_mb_1_child_4{
+    border-top: 1px solid var(--border-of-mb-item);
+        border-left: 1px solid var(--border-of-mb-item);
+        border-right: 1px solid var(--border-of-mb-item);
+        border-top-right-radius: 24px;
+        border-top-left-radius: 24px;
+}
+ 
+/* .banner_mb_1_child_2_span,  .banner_mb_1_child_4_span{
+    margin-top: 40px;
+} */
+.banner_mb_1_child_2_span, .banner_mb_1_child_3_span, .banner_mb_1_child_4_span{
+    margin-top: 5px;
+    font-weight: 600;
+    line-height: 2rem;
+    font-size: 1.4rem;
+    color: var(--yt-hero-tandc-color);
+    width: 100%;
+    text-align: center;
+}
+
+.banner_mb_1_child p {
+    color: var(--ytt-hero-btn-bg);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.6rem;
+    line-height: 2rem;
+    font-weight: 600;
+}
+
+.banner_mb_cencel_item_span{
+    color: var(--yt-text-fade-color);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 0.8rem;
+    line-height: 2rem;
+    font-weight: 700;
+    margin-top: -8px;
+}
+
+.content_all_child_of_2item{
+    display: flex;
+    padding: 20px 20px;
+    border-top: 1px solid var(--border-of-mb-item);
+            border-left: 1px solid var(--border-of-mb-item);
+            border-right: 1px solid var(--border-of-mb-item);
+            width: 100%;
+            height: 100%;
+        }
+.content_all_child_of_2item img{
+    margin: auto;
+}
+.content_all_child_of_2item_1{
+    border-top: 1px solid var(--border-of-mb-item);
+     border-left: none;
+      border-right: none;
+     font-family: Roboto, "Arial", sans-serif;
+    font-size: 0.8rem;
+    line-height: 1.4rem;
+    font-weight: 400;
+    padding-left: 0px;
+    
+}
+.content_all_child_of_2item_1{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.content_all_child_of_2item_1 span{
+    font-size: 0.9rem;
+}
+.content_all_child_of_2item_extra{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 1em;
+    font-family: Roboto, "Arial", sans-serif;
+}
+
+.bottom_of_mb_box_item{
+    border: 1px solid var(--border-of-mb-item);
+            border-bottom-right-radius: 24px;
+            border-bottom-left-radius: 24px;
+}
+
+.banner_of_tandc_cm{
+    background-color: var(--tandm-bg);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.banner_of_tandc_cm p{
+    margin-top: 8px;
+}
+
+.container_of_sec3_ee_v2{
+    padding-top: 0px;
+}
+
+.para_area_hero_section_v2 p{
+width: 100%;
+}
+.hearSectionMainArea_v2{
+    margin-bottom: 100px;
+}
+
+.quich_qanda{
+    max-width: 1240px;
+    margin: auto;
+    background-color: var(--tandm-bg);
+    border-radius: 20px;
+}
+
+.hero_sec_img_area_v2{
+        font-family:  Youtube Light;
+    font-size: 4rem;
+    line-height: 6.1rem;
+}
+.container_of_quick_qanda{
+    padding: 30px;
+}
+.quich_qanda{
+    margin-bottom: 60px;
+}
+.qandholder{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+}
+
+.qanditem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0px;
+border-bottom: 1px solid var(--border-of-mb-item);
+}
+.heading_qandt{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.qanditem8{
+    border-bottom: 0px;
+    padding: 20px 0px;
+    padding-bottom: 0px;
+}
+.heading_qandt span, .qanditem8 span{
+     font-family: Roboto, "Arial", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.4rem;
+    font-weight: 500;
+    word-spacing: 2px;
+    color: var(--yt-hero-main-font);
+}
+.qanditem{
+    cursor: pointer;
+}
+.content_qand_t{
+    width: 100%;
+    margin-top: 15px;
+}
+.rs_link_V2{
+    font-size: 1rem;
+}
+
+.part_1_of_content_q_and_t{
+    color: var(--yt-text-fade-color);
+
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 450;
+}
+.part_2_of_content_q_and_t{
+    margin-top: 20px;
+    color: var(--yt-text-fade-color);
+    font-family: Roboto, "Arial", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 450;
+}
+.bolder{
+    color: #606060;
+    font-weight: 600;
+}
+
+.qanditem{
+    overflow: hidden;
+}
+
+
+.part_2_of_content_q_and_t ul{
+    padding-left: 20px;
+}
+
+.content_qand_t a {
+    text-decoration: none;
+    color:#065fd4e0;
+}
+
+.roate_me{
+    transform: rotate(180deg);
+}
+
+@media (max-width: 1314px) {
+    .box_of_container_section3_right h1 {
+        font-size: 2rem;
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 1271px) {
+    .price_and_plans {
+        padding: 32px 50px;
+    }
+
+    .price_section_1 {
+        flex-wrap: wrap;
+
+    }
+
+    .box_4_of_price_section_1 {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 1067px) {
+    .price_box {
+        max-width: 500px;
+    }
+
+    .sub_containet_of_section3 {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .box_of_container_section3_right {
+        text-align: center;
+    }
+
+    .box_of_container_section3_right h1 {
+        font-size: 3rem;
+        width: 100%;
+        text-align: center;
+    }
+    .container_pw{
+        flex-direction: column;
+    }
+    .pw_left_item_in_container{
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    border-radius: 0px;
+        border-top-right-radius: 38.5px;
+    border-top-left-radius: 38.5px;
+        display: flex;
+    }
+   
+    .pw_right_item_in_container img{
+    border-radius: 0px;
+    border-bottom-left-radius: 38.5px;
+    border-bottom-right-radius: 38.5px;
+        
+    }
+}
+
+@media (max-width: 810px) {
+    .compare_mp_containerhead{
+        padding: 30px 14px;
+    }
+    .top_of_mb_box, .middle_of_mb_box, .bottom_of_mb_box {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0px;
+    }
+    .content_all_child_of_2item_1,.banner_mb_1_child_1 {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .banner_mb_1_child_2_span, .banner_mb_1_child_3_span, .banner_mb_1_child_4_span {
+        font-size: 1.1rem;
+    }
+    .banner_mb_1_child p{
+        font-size: 1.1rem;
+    }
+    .banner_mb_cencel_item_span{
+            font-size: 0.6em;
+    }
+    .mb_btn button {
+        font-size: 0.50em;
+    }
+    .banner_mb_1_child{
+                gap: 0.2em;
+    }
+    .content_all_child_of_2item_extra span{
+        font-size: 0.7em;
+    }
+    .content_all_child_of_2item {
+        padding: 15px;
+    }
+    .content_all_child_of_2item {
+        border-left: none;
+        border-right: none;
+    }
+    .bottom_of_mb_box_item{
+         border-radius: 0px;
+    }
+    .banner_mb_1_child_2, .banner_mb_1_child_3, .banner_mb_1_child_4 {
+        border: 0px;
+    }
+}
+
+@media (max-width: 570px) {
+    .price_and_plans {
+        padding: 32px 10px;
+    }
+
+    .price_and_plan_new {
+        padding: 32px 15px;
+    }
+
+    .front_text_area_of_plan h1 {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        text-align: center;
+    }
+
+    .front_text_area_of_plan {
+        padding-bottom: 40px;
+    }
+
+    .front_text_area_of_plan_e_F {
+        padding-bottom: 0px;
+        padding-top: 20px;
+    }
+
+    .box_of_container_section3_right h1 {
+        width: 100%;
+        text-align: center;
+        font-size: 2rem;
+        line-height: 2.6rem;
+        text-align: center;
+    }
+
+    .front_text_area_of_plan_e_F h1 {
+        font-size: 2.9rem;
+        line-height: 3.5rem;
+    }
+
+    .hero_sec_img_area span {
+        width: 90%;
+        text-align: center;
+        line-height: 5.5rem;
+    }
+
+    .para_area_hero_section p {
+        font-size: 1rem;
+        line-height: 2rem;
+    }
+
+    .container_of_sec3_ee {
+        padding: 10px 20px;
+    }
+
+    .container_of_section3_ef {
+        margin: 60px 10px;
+    }
+    .preview_window_container{
+        margin: 60px 20px;
+    }
+}
+        
