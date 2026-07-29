@@ -1111,6 +1111,12 @@ border-bottom: 1px solid var(--border-of-mb-item);
 }
 
 @media (max-width: 570px) {
+    .hero_sec_img_area {
+        font-size: clamp(40px,4rem,54px);
+    }
+    .top_text_of_member_ship{
+        margin: 0px;
+    }
     .price_and_plans {
         padding: 32px 10px;
     }
